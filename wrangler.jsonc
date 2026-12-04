@@ -1,0 +1,23 @@
+{
+  // The main site, mxaworks.com: plain files, no code runs on the server. It is its own Worker in the
+  // Cloudflare dashboard, built from this repository.
+  // Build command there: node tools/make-dist.js    Deploy command: npx wrangler@4 deploy
+  "name": "mxaworks",
+  "compatibility_date": "2026-11-01",
+
+  "assets": {
+    "directory": "./dist",
+    // /privacy is answered from privacy.html and never as /privacy/: the pages' relative addresses rely on it
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+
+  // Only the site's own addresses serve it: no workers.dev address, no preview addresses.
+  "workers_dev": false,
+  "preview_urls": false,
+
+  "routes": [
+    { "pattern": "mxaworks.com", "custom_domain": true },
+    { "pattern": "www.mxaworks.com", "custom_domain": true }
+  ]
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="{{site.lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>{{copy.notFoundPageTitle}}</title>
+<meta name="theme-color" content="#dde4de">
+<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body class="page-small">
+<header class="sign sign-small">
+  <a class="sign-name" href="/">{{> logo}}{{site.name}}</a>
+  <p class="sign-by">{{copy.signBy}} {{site.by}}</p>
+</header>
+<main>
+  <div class="gap-shelf" aria-hidden="true"><span class="bookend bookend-left"></span><span class="gap-space"></span><span class="bookend"></span></div>
+  <section class="libcard libcard-page" aria-labelledby="missing-title">
+    <h1 id="missing-title">{{copy.notFoundTitle}}</h1>
+    <p>{{copy.notFoundBody}}</p>
+    <div class="libcard-foot">
+      <p class="stamp stamp-missing"><span>{{copy.stampMissing}}</span></p>
+      <p class="libcard-back"><a class="back" href="/">{{copy.backToShelf}}</a></p>
+    </div>
+  </section>
+</main>
+</body>
+</html>

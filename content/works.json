@@ -1,0 +1,161 @@
+[
+  {
+    "id": "npclone",
+    "no": 4,
+    "title": "NPClone",
+    "kind": "An interview and a talking 3D character",
+    "line": "Answer a few questions and meet the NPC version of you.",
+    "about": [
+      "A wind-up samurai robot interviews you. It asks things like whether you prefer a big party or a small table, and how you laugh in a text. Then it builds a talking 3D character from your answers, with a class such as Bard or Knight and six stats.",
+      "You can chat with the character, and friends can meet it through a link. It is an AI and says so. It is not you."
+    ],
+    "notes": [
+      "Free demo of 5 turns, no sign-up",
+      "For adults only (18+)",
+      "In English and Turkish"
+    ],
+    "subjects": [
+      "Samurai, clockwork",
+      "Selves, spare"
+    ],
+    "status": "shelf",
+    "since": "2026-11-29",
+    "year": 2026,
+    "url": "https://npclone.mxaworks.com/",
+    "spine": {
+      "cover": "#1f2a5c",
+      "ink": "#f6e7b0",
+      "band": "#c03a32",
+      "face": "pixel",
+      "w": 1.08,
+      "h": 1.04
+    },
+    "mark": "npclone",
+    "featured": true,
+    "plate": {
+      "file": "npclone.jpg",
+      "w": 600,
+      "h": 480,
+      "alt": "NPClone's start page: the line Meet the NPC version of you, a small wind-up robot in a red straw hat and a blue jacket, a speech bubble asking if you want to become an NPC, and a red button."
+    }
+  },
+  {
+    "id": "bestday",
+    "no": 3,
+    "title": "BestDay Predictor",
+    "kind": "A daily planner with a game",
+    "line": "Hocus pocus, find your focus.",
+    "about": [
+      "You answer seven questions. BestDay Predictor puts a percentage on tomorrow and explains the number. Then it gives you a plan that stays fixed once you accept it. There is no editing your way to an easier win.",
+      "There is also a daily game: seven claims about focus, sleep and habits, each answered with the study behind it. A witch sings an intro song and guesses what you are like. Tap \"Quiet, witch\" and she stops guessing."
+    ],
+    "notes": [
+      "Free, no account",
+      "Your answers stay in your browser",
+      "Includes the daily game Fact or hocus pocus?"
+    ],
+    "subjects": [
+      "Tomorrow, forecasts of",
+      "Focus, myths about"
+    ],
+    "status": "shelf",
+    "since": "2026-12-03",
+    "year": 2026,
+    "url": "https://bestdaypredictor.mxaworks.com/",
+    "spine": {
+      "cover": "#ffb020",
+      "ink": "#0a0b0e",
+      "band": "#6d4fc2",
+      "face": "round",
+      "w": 1.0,
+      "h": 0.96
+    },
+    "mark": "bestday",
+    "plate": {
+      "file": "bestday.jpg",
+      "w": 600,
+      "h": 480,
+      "alt": "BestDay Predictor's forecast card on a dark screen: an amber ring around 38 to 44 percent predicted productivity, a confidence label of 70 percent, and a short paragraph that explains the number."
+    }
+  },
+  {
+    "id": "eggcrush",
+    "no": 2,
+    "title": "Egg Crush",
+    "kind": "A small, fast arena brawler",
+    "line": "Crack them before they crack you.",
+    "about": [
+      "Painted Easter eggs spin like tops in a candy-coloured bowl and slam into each other until the shells break.",
+      "Crush every egg in the wave, then pick an upgrade and see how many waves you survive. The egg that brings more speed into a hit deals more damage and takes less."
+    ],
+    "notes": [
+      "Free",
+      "Browser game for computer or phone",
+      "Also for Windows",
+      "Made with Unity"
+    ],
+    "subjects": [
+      "Eggs, painted",
+      "Easter, disorder at"
+    ],
+    "status": "shelf",
+    "since": "2026-11-26",
+    "year": 2026,
+    "url": "https://muntvanes.itch.io/eggcrush",
+    "spine": {
+      "cover": "#ff9ad5",
+      "ink": "#2a1b3d",
+      "band": "#e8590c",
+      "face": "candy",
+      "w": 0.84,
+      "h": 0.86
+    },
+    "mark": "eggcrush",
+    "plate": {
+      "file": "eggcrush.jpg",
+      "w": 600,
+      "h": 480,
+      "alt": "The cover of Egg Crush: five painted eggs with cross faces spin in a wicker bowl on a spring meadow, under the glossy orange logo with a small cracked egg beside it."
+    }
+  },
+  {
+    "id": "thelastboar",
+    "no": 1,
+    "title": "The Last Boar",
+    "kind": "An action shooter in the snow",
+    "line": "Now the boar wants revenge.",
+    "about": [
+      "On Christmas night the Koala King and his animal army storm the pig farm. The last wild boar comes home from the forest to find nothing but scarves in the snow.",
+      "You play the boar through ten levels of waves, ending with the Koala King. You start by dashing into things, then get five guns, one of them a peppermint rifle. Enemies pop like balloons, and the waves keep coming while you shop."
+    ],
+    "notes": [
+      "Paid on itch.io",
+      "For Windows",
+      "Keyboard and mouse, or a gamepad",
+      "World leaderboard and a manga intro"
+    ],
+    "subjects": [
+      "Boars, vengeful",
+      "Koalas, tyrannical"
+    ],
+    "status": "shelf",
+    "since": "2026-11-21",
+    "year": 2026,
+    "url": "https://muntvanes.itch.io/thelastboar",
+    "spine": {
+      "cover": "#0b1018",
+      "ink": "#e9e4d8",
+      "band": "#c8261e",
+      "face": "slab",
+      "w": 1.28,
+      "h": 1.0
+    },
+    "mark": "thelastboar",
+    "plate": {
+      "file": "thelastboar.jpg",
+      "w": 600,
+      "h": 480,
+      "alt": "The cover of The Last Boar: a wild boar in a red scarf with a shotgun on its back charges through night snow, with toy soldier rabbits and the Koala King on a throne behind it."
+    }
+  }
+]

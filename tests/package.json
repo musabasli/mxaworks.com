@@ -1,0 +1,14 @@
+{
+  "name": "mxaworks-tests",
+  "private": true,
+  "description": "Tests of the mxaworks.com front page. The site itself needs nothing installed; only these tests do.",
+  "scripts": {
+    "test": "node run.js",
+    "unit": "node run.js --unit",
+    "e2e": "node run.js --e2e",
+    "shots": "node shot.js"
+  },
+  "devDependencies": {
+    "playwright": "1.65.1"
+  }
+}

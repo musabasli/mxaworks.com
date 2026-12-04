@@ -1,0 +1,18 @@
+# ads.txt of mxaworks.com
+#
+# Ad buyers read this file from the bare domain, https://mxaworks.com/ads.txt, and apply it to every address under the
+# domain: www, each work's own address and any later one. Only if this file names an address with a line such as
+# subdomain=name.mxaworks.com is that address's own ads.txt read instead of this file, and then the address's file
+# replaces this list; it does not add to it. So the one AdSense line goes here.
+#
+# There is no seller yet. The IAB ads.txt 1.1 specification no longer accepts an empty file for that, it asks for one
+# placeholder record, which is the last line below.
+#
+# WHERE THE ADSENSE LINE GOES, once Google has approved the site: delete the placeholder record and put the line from
+# the AdSense account in its place. It has this form (the account's own publisher id after "pub-", and the last value is
+# Google's certification id):
+#   google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+# The ads themselves run on the works' own sites, never on this page: its security policy in public/_headers allows no
+# outside script, and tools/make-dist.js refuses any looser policy.
+OWNERDOMAIN=mxaworks.com
+placeholder.example.com, placeholder, DIRECT, placeholder

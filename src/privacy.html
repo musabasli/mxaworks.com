@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="{{site.lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{copy.privacyTitle}}: {{site.name}}</title>
+<meta name="description" content="{{copy.privacyP1}}">
+<link rel="canonical" href="{{site.url}}/privacy">
+<meta name="theme-color" content="#dde4de">
+<link rel="icon" href="favicon.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="page-small">
+<header class="sign sign-small">
+  <a class="sign-name" href="index.html">{{> logo}}{{site.name}}</a>
+  <p class="sign-by">{{copy.signBy}} {{site.by}}</p>
+</header>
+<main>
+  <section class="libcard libcard-page" aria-labelledby="privacy-title">
+    <h1 id="privacy-title">{{copy.privacyTitle}}</h1>
+    <p>{{copy.privacyP1}}</p>
+    <p>{{copy.privacyP2}}</p>
+    <p>{{copy.privacyP3}}</p>
+    <p>{{copy.privacyP4}}</p>
+    <p>{{copy.colophonContact}} <!--email_off--><a href="mailto:{{site.contact}}">{{site.contact}}</a><!--/email_off--></p>
+    <p class="libcard-updated">{{copy.privacyUpdated}}: <time datetime="{{site.updated}}">{{site.updatedLong}}</time></p>
+    <p class="libcard-back"><a class="back" href="index.html">{{copy.backToShelf}}</a></p>
+  </section>
+</main>
+</body>
+</html>

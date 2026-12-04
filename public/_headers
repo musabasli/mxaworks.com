@@ -1,0 +1,49 @@
+# Cloudflare reads this file from the assets folder (dist/) and does not serve it. Limits: at most 100 rules, each line
+# at most 2000 characters (tools/make-dist.js refuses a file that breaks either).
+#
+# The headers of every rule that matches a path are joined. So the security rule below sets no Cache-Control, and each
+# cache rule sets nothing but Cache-Control: a path can never get two cache times (two would be joined into one
+# self-contradicting value). The host still adds its own defaults to anything not named here.
+
+# SECURITY, every path. The policy is the one in docs/CONTRACT.md section 7, word for word. The pages carry no inline
+# script or style, no storage and no cookie, and ask nobody else for anything, so the policy allows only this site's own
+# files: nothing outside 'self', no 'unsafe-' of any kind, no counter. Changing it means changing the contract, the pages
+# and the gate together (tools/make-dist.js refuses an 'unsafe-' word and any other host here).
+# HSTS has no includeSubDomains on purpose: the other addresses under this domain are other projects and keep their own
+# say. Referrer-Policy sends only the origin ("https://mxaworks.com/") when a visitor follows a link to a work on
+# another address, never the path. The Permissions-Policy switches off the five browser powers a plain page never uses.
+/*
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Strict-Transport-Security: max-age=31536000
+
+# FONTS, 30 days. The files never change under one name and they are the heaviest part of a visit (about 230 KB for all
+# six lettering families), so a returning visitor should not fetch them again. Not a year: a font has no fingerprint in
+# its name, so a replaced file could not reach people who already hold the old one.
+# A made-up name under /fonts/ answers 404 and is kept as long; the gate refuses a build in which a named font is missing.
+/fonts/*
+  Cache-Control: public, max-age=2592000
+
+# PLATES (the picture of each work), ICONS and the SHARE PICTURE, one day. A plate is swapped or the icon redrawn
+# when a work changes, and the names carry no fingerprint, so a day is the longest anyone may keep seeing the old one.
+/plates/*
+  Cache-Control: public, max-age=86400
+/favicon.svg
+  Cache-Control: public, max-age=86400
+/apple-touch-icon.png
+  Cache-Control: public, max-age=86400
+/og.png
+  Cache-Control: public, max-age=86400
+
+# THE STYLE SHEETS AND THE ONE SCRIPT (site.css, works.css, shelf.js) have no rule on purpose: the host's default applies.
+# They change with a release together with the markup of the pages (works.css with every new work), and their names carry
+# no fingerprint, so a copy kept even for an hour would dress the new page with the old style sheet and look broken.
+# By the host's default (see the last note) the browser asks again on every visit and is told "not changed" when the
+# file is the same: a returning visitor pays one small request for each of the three and always gets the style sheet
+# that belongs to the page.
+
+# Everything else (the pages, robots.txt, sitemap.xml, ads.txt) gets no rule: the host's own default makes the browser
+# ask again on every visit ("public, max-age=0, must-revalidate"), so a new release shows at once.

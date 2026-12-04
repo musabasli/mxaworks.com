@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="{{site.lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{copy.pageTitle}}</title>
+<meta name="description" content="{{site.description}}">
+<link rel="canonical" href="{{site.url}}/">
+<meta name="theme-color" content="#dde4de">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{site.name}}">
+<meta property="og:title" content="{{copy.pageTitle}}">
+<meta property="og:description" content="{{site.description}}">
+<meta property="og:url" content="{{site.url}}/">
+<meta property="og:image" content="{{site.url}}/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{copy.pageTitle}}">
+<meta name="twitter:description" content="{{site.description}}">
+<meta name="twitter:image" content="{{site.url}}/og.png">
+<link rel="icon" href="favicon.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="works.css">
+<script src="shelf.js" defer></script>
+<script type="application/ld+json">{{{jsonLd}}}</script>
+</head>
+<body class="page-shelf">
+<a class="skip" href="#shelf">{{copy.skipLink}}</a>
+<header class="sign">
+  <h1 class="sign-name">{{> logo}}{{site.name}}</h1>
+  <p class="sign-by">{{copy.signBy}} {{site.by}}</p>
+  <p class="sign-line">{{copy.signLine}}</p>
+</header>
+<main>
+  <div class="shelf{{#if firstFeatured}} shelf-first-flagged{{/if}}{{#unless hasWorks}} shelf-empty{{/unless}}">
+    <ol id="shelf">
+{{#each works}}{{> book}}{{/each}}    </ol>
+    <p class="shelf-end" aria-hidden="true"><span class="bookend"></span></p>
+    <p class="librarian" role="img" aria-label="{{copy.mascotAlt}}"><span class="librarian-figure"></span></p>
+    <p class="room"><span class="room-note">{{copy.librarianLabel}}</span></p>
+{{#if hasWorks}}    <p class="shelf-label"><span>{{copy.shelfLabel}}</span></p>
+{{/if}}  </div>
+  <div class="desk">
+    <section class="libcard" aria-labelledby="desk-title">
+      <h2 id="desk-title">{{copy.libraryCardTitle}}</h2>
+      <p>{{copy.libraryCardBody1}}</p>
+      <p>{{copy.libraryCardBody2}}</p>
+    </section>
+  </div>
+  <section class="catalogue" aria-labelledby="catalogue-title">
+    <h2 id="catalogue-title">{{copy.catalogueTitle}}</h2>
+    <p class="catalogue-intro">{{copy.catalogueIntro}}</p>
+    <ol id="catalogue">
+{{#each works}}      <li data-work="{{id}}">
+        <span class="cat-no">{{no3}}</span>
+        <span class="cat-title">{{#if isLive}}<a href="{{url}}">{{title}}</a>{{/if}}{{#if isSoon}}{{title}}{{/if}}</span>
+        <span class="cat-dots" aria-hidden="true"></span>
+        <span class="cat-host">{{host}}</span>
+        <span class="cat-state">{{#if isLive}}{{copy.cardSince}} {{sinceLong}}{{/if}}{{#if isSoon}}{{copy.catalogueSoon}}{{/if}}</span>
+      </li>
+{{/each}}    </ol>
+  </section>
+</main>
+<footer class="colophon">
+  <h2>{{copy.colophonTitle}}</h2>
+  <p>{{copy.colophonWho}}</p>
+  <p>{{copy.colophonPrivacy}}</p>
+  <p>{{copy.colophonContact}} <!--email_off--><a href="mailto:{{site.contact}}">{{site.contact}}</a><!--/email_off--></p>
+  <p><a href="privacy.html">{{copy.privacyLink}}</a></p>
+</footer>
+</body>
+</html>

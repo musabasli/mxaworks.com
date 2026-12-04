@@ -1,0 +1,25 @@
+      <li class="book {{wClass}} {{fClass}}{{#if featured}} book-flagged{{/if}}" data-work="{{id}}">
+        <details id="{{id}}" name="shelf"{{#if featured}} open{{/if}}>
+          <summary class="spine"><span class="spine-body"><span class="spine-band">{{{markSvg}}}</span> <span class="spine-title">{{title}}</span> <span class="spine-ornament" aria-hidden="true">{{{ornamentSvg}}}</span> <span class="spine-sticker" aria-hidden="true"><span>MXA</span> <span>{{no3}}</span></span></span>{{#if featured}} <span class="spine-flag">{{copy.featuredFlag}}</span>{{/if}}</summary>
+          <section class="card" aria-labelledby="{{id}}-title">
+            <p class="card-callno"><span class="vh">{{copy.cardCallNo}} </span><span>MXA</span> <span>{{no3}}</span> <span>{{year}}</span></p>
+            <p class="card-author">{{copy.cardAuthor}}</p>
+            <h2 class="card-title" id="{{id}}-title"><span class="vh">{{copy.openCard}} </span>{{title}}</h2>
+            <p class="card-line">{{line}}</p>
+{{#if hasPlate}}            <figure class="card-plate"><img src="{{plate.src}}" width="{{plate.w}}" height="{{plate.h}}" alt="{{plate.alt}}"{{#unless featured}} loading="lazy"{{/unless}} decoding="async">{{#if isLive}}<a href="{{url}}" tabindex="-1" aria-hidden="true"></a>{{/if}}</figure>
+{{/if}}            <p class="card-imprint">{{site.city}} : {{site.name}}, {{year}}.</p>
+            <p class="card-kind">{{kind}}.</p>
+{{#each about}}            <p class="card-about">{{text}}</p>
+{{/each}}{{#if hasNotes}}            <ul class="card-notes" aria-label="{{copy.cardNotes}}">
+{{#each notes}}              <li>{{text}}</li>
+{{/each}}            </ul>
+{{/if}}            <p class="card-tracing">{{#each subjects}}{{n}}. {{text}}. {{/each}}{{copy.cardTracingEnd}}</p>
+            <div class="card-foot">
+{{#if isLive}}              <p class="stamp stamp-live"><span>{{copy.stampLive}}</span> <time datetime="{{sinceIso}}">{{sinceStamp}}</time></p>
+              <p class="card-out"><a class="take" href="{{url}}">{{copy.takeOut}}<span class="vh">: {{title}}</span></a> <span class="card-host"><span class="vh">{{copy.cardAddress}}: </span>{{host}}</span></p>
+{{/if}}{{#if isSoon}}              <p class="stamp stamp-soon"><span>{{copy.stampSoon}}</span></p>
+              <p class="card-out card-out-soon">{{copy.soonLine}} <span class="card-host">{{host}}</span></p>
+{{/if}}            </div>
+          </section>
+        </details>
+      </li>
